@@ -1,0 +1,69 @@
+body {
+ background-image: url('https://static.vecteezy.com/ti/vetor-gratis/p1/12051235-fundo-de-negocios-de-tecnologia-de-circuito-preto-design-de-fundo-de-textura-de-placa-de-circuito-de-tecnologia-moderna-conceitos-de-tecnologias-de-computador-quantico-vetor.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: rgb(255, 255, 255);
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0 10%;
+  text-align: left; 
+ }
+
+h1 {
+  color: rgb(255, 255, 255);
+  text-shadow: 2px 2px 4px rgba(230, 215, 7, 0.5);
+}
+h2 , h3 {
+  color: rgb(255, 255, 255);
+  text-shadow: 2px 2px 4px rgba(230, 215, 7, 0.5);
+}
+
+
+@media (max-width: 768px) {
+  body {
+    padding: 0 5%;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .card {
+    max-width: 350px;
+  }
+
+  .logo {
+    width: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 0 2%;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+
+  .logo {
+    width: 50px;
+  }
+
+  .section h3 {
+    font-size: 20px;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
